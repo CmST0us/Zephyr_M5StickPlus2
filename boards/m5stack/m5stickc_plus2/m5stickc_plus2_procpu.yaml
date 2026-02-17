@@ -1,0 +1,16 @@
+identifier: m5stickc_plus2/esp32/procpu
+name: M5StickC PLUS2 PROCPU
+type: mcu
+arch: xtensa
+toolchain:
+  - zephyr
+supported:
+  - gpio
+  - i2c
+  - spi
+  - watchdog
+  - uart
+  - pinmux
+  - nvs
+  - display
+vendor: m5stack

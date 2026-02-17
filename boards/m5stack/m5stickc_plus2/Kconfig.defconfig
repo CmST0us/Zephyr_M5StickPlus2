@@ -1,0 +1,10 @@
+# M5StickC PLUS2 board configuration
+
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_M5STICKC_PLUS2_ESP32_PROCPU
+
+config GPIO_HOGS_INIT_PRIORITY
+	default 70
+
+endif # BOARD_M5STICKC_PLUS2_ESP32_PROCPU
