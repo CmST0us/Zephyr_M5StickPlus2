@@ -193,3 +193,10 @@
 &wifi {
 	status = "okay";
 };
+
+/* SPM1423 PDM microphone (CLK=GPIO0, DATA=GPIO34) */
+&i2s0 {
+	status = "okay";
+	pinctrl-0 = <&i2s0_default>;
+	pinctrl-names = "default";
+};

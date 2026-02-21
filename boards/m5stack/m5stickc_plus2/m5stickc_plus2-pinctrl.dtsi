@@ -41,4 +41,11 @@
 			output-high;
 		};
 	};
+
+	i2s0_default: i2s0_default {
+		group1 {
+			pinmux = <I2S0_O_BCK_GPIO0>,    /* PDM CLK output to mic */
+				 <I2S0_I_SD_GPIO34>;     /* PDM DATA input from mic */
+		};
+	};
 };
